@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(to right, #f8fafc, #eef2ff);
+    color:#222;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+}
+
+nav h2{
+    color:#4f46e5;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#4f46e5;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:120px 20px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:15px;
+    color:#111827;
+}
+
+header p{
+    font-size:22px;
+    color:#6b7280;
+}
+
+/* Sections */
+section{
+    margin:30px auto;
+    width:85%;
+    background:white;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.06);
+}
+
+h2{
+    margin-bottom:20px;
+    color:#4f46e5;
+    font-size:28px;
+}
+
+/* Skills */
+#skills ul{
+    list-style:none;
+}
+
+#skills ul li{
+    display:inline-block;
+    padding:12px 20px;
+    margin:10px;
+    background:linear-gradient(to right, #6366f1, #8b5cf6);
+    color:white;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+#skills ul li:hover{
+    transform:scale(1.05);
+}
+
+/* Projects */
+#projects p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* Contact */
+#contact p{
+    margin:12px 0;
+    font-size:17px;
+}
+
+/* Hover effect for sections */
+section:hover{
+    transform:translateY(-3px);
+    transition:0.3s;
+}
+
+/* Mobile responsive */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        padding:20px;
+    }
+
+    nav ul{
+        margin-top:15px;
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav ul li{
+        margin:10px 0;
+    }
+
+    header h1{
+        font-size:35px;
+    }
+
+    header p{
+        font-size:18px;
+    }
+
+    section{
+        width:92%;
+    }
+}
